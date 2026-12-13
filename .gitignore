@@ -1,0 +1,5 @@
+godot/.godot/
+godot/build/
+*.apk
+*.idsig
+shots/phone-*.png
